@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PlantMedi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <h2 class="logo">🌿 PlantMedi</h2>
+    <div class="nav-links">
+      <button>About App</button>
+      <button>Search Disease</button>
+      <button>Contact</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>AI-Based Plant Disease Detection</h1>
+    <p>Upload a plant image or search disease manually</p>
+
+    <!-- Upload Box -->
+    <div class="upload-box" onclick="openFileInput()">
+      <p>🔍 Click to Upload or Capture Plant Image</p>
+      <input type="file" id="fileInput" accept="image/*" capture="environment" hidden />
+    </div>
+
+    <!-- Preview -->
+    <img id="preview" class="preview" />
+
+    <!-- Search Section -->
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Enter plant disease name..." />
+      <button onclick="searchDisease()">Search</button>
+    </div>
+
+    <!-- Result -->
+    <div id="result" class="result-box"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
